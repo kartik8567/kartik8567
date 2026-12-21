@@ -24,6 +24,13 @@ My own product: offline-first billing, stock, payments and GST for Indian wholes
 
 ---
 
+### In Python
+
+- **[Lead Pipeline](https://github.com/kartik8567/lead-pipeline)** · `Python` `FastAPI` `PostgreSQL` `Docker`: incremental ETL that cleans lead exports from four messy sources and groups rows into people with union-find (2,000 rows became 1,128 people), then serves a prioritised call queue over a FastAPI API. 100 pytest tests and CI.
+- **[RAG Support Bot](https://github.com/kartik8567/rag-support-bot)** · `Python` `FastAPI` `pgvector`: a support chatbot that merges Postgres full-text search and vector search with rank fusion, streams cited answers over SSE, calls tools, and is scored by a retrieval eval on 50 labelled questions. 74 pytest tests and CI.
+
+---
+
 ### Earlier projects
 
 - **[Trader Performance vs. Market Sentiment](https://github.com/kartik8567/trader-performance-vs-market-sentiment)** · `Python` `pandas` `scikit-learn`: 211,224 trades tested against the Bitcoin Fear & Greed index, three different ways, with a report and a Streamlit app.
